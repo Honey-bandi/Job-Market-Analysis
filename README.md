@@ -1,4 +1,3 @@
-# Job-Market-Analysis
 # Job Market Analysis 📊
 
 ## Project Overview
